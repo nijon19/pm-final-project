@@ -8,7 +8,19 @@
 
 **Path:** _StreamLine Spotlight (B2C) · RouteLogic Velocity (B2B) · my own initiative_
 
-_One line on why you picked it._
+# Problem Hook & Value Proposition (Module 1)
+
+## Responses
+- **Chosen path, which scenario are you committing to? (StreamLine or RouteLogic, or your own):** StreamLine
+- **Strategic crisis, based on the brief, if the company does nothing for 12 months, what happens to its market position?:** the platform risks becoming an easy-to-cancel subscription as viewers who value quality move to competitors that help them find something worth watching.
+- **Moment of misery, what is the user likely doing outside the product (Google, spreadsheets, a competitor) because your tool isn’t serving them?:** googling best tv-shows
+- **Problem hook, summarize the business risk and user pain into one urgent sentence.:** Every time viewers leave to find something worth watching, the platform risks losing their evening to a competitor and their subscription at the next renewal.
+- **Value proposition, based on the proposed initiative (Spotlight or Velocity), what is the new value and why is it urgent to launch now?:** For viewers who value quality over volume, we will bring curated picks they can trust to find something worth watching in minutes, because every frustrating search makes it more likely they’ll turn to a competitor first.
+
+## Cold-read your own hook
+- **Is the business risk high enough to justify a new initiative, a high-stakes threat, or a minor inconvenience?:** Enough to justify Spotlight. Engagement has plateaued, and losing viewing time to competitors puts renewals at risk. Rising churn among quality-focused viewers would make it a high-stakes threat.
+- **Is the moment of misery a systemic problem or just an edge case?:** Likely systemic for quality-focused viewers. If they regularly turn to Google  to pick a title, discovery is failing at a recurring moment. We still need to verify how often it happens.
+- **Does the value proposition actually remove the obstacle you identified, or is it a generic feature?:** Yes, if viewers can trust the picks enough to start watching without checking elsewhere. A curated row delivers that value only if it helps them choose.
 
 ## 2. The strategic crisis
 
