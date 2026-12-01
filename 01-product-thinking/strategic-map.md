@@ -4,6 +4,7 @@
 > Do the lab in the **Module 1 · Exercise 1 Guide** (linked from the Module 1 deck), then click **⬇ Download .md** — it saves as this exact file. Commit it here.
 > It's the discovery groundwork behind your `problem-hook.md`.
 
+<img width="1264" height="886" alt="image" src="https://github.com/user-attachments/assets/804d040b-aad1-4f97-84b9-9ea1692d5c97" />
 
 
 - **Feature with no strategic answer (why is this a 12-week priority?):** _(not filled in)_
