@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StreamLine Spotlight · Simplified PRD</title>
+<style>
+:root{color-scheme:light;--ink:#172521;--muted:#4b5c55;--paper:#f0f3ee;--line:#d5dfd6;--green:#265842;--lime:#d8f6a4}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}
+.wrap{width:min(1040px,100% - 36px);margin:32px auto 64px}
+.hero{background:#16362d;color:#fff;padding:clamp(24px,6vw,64px);border-radius:24px}
+.eyebrow{font-size:.875rem;letter-spacing:.11em;text-transform:uppercase;font-weight:750;color:var(--green);margin:0 0 8px}
+.hero .eyebrow{color:var(--lime)}h1,h2,h3,p{margin:0}h1{font-size:clamp(2.7rem,8vw,5.1rem);letter-spacing:-.07em;line-height:1.02}h2{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.15;letter-spacing:-.045em}h3{font-size:1.1rem;margin:24px 0 7px}p+p{margin-top:10px}
+.hero .lead{max-width:62ch;margin:17px 0 20px;color:#e0ede4;font-size:1.125rem}.meta{color:#e0ede4;font-size:.95rem;margin-bottom:20px}
+a{color:var(--green)}a:focus-visible{outline:2px solid currentColor;outline-offset:4px}.cta{display:inline-block;background:var(--lime);color:#16362d;text-decoration:none;padding:9px 16px;border-radius:8px;font-weight:750}
+nav{display:flex;flex-wrap:wrap;gap:12px 24px;margin:18px 4px}nav a{font-weight:700;text-decoration-thickness:1px;text-underline-offset:4px}
+section{background:white;border:1px solid var(--line);border-radius:18px;padding:clamp(20px,4vw,38px);margin-bottom:16px;scroll-margin-top:12px}
+.quote{border-left:4px solid #6b9b61;padding-left:16px;margin:8px 0 12px}.quote p{font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.grid.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{background:#eff5eb;border:1px solid var(--line);border-radius:10px;padding:14px}.card strong{display:block;color:var(--green);margin-bottom:4px}
+table{width:100%;border-collapse:collapse;font-size:.95rem}caption{text-align:left}th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}thead{background:#eff5eb}tbody th{width:31%}ul{margin:6px 0 0;padding-left:22px}li+li{margin-top:7px}.muted{color:var(--muted);margin-top:8px}
+@media(max-width:640px){.wrap{margin-top:16px}.grid,.grid.metrics{grid-template-columns:1fr}td,th{padding:7px 5px}}
+@media print{body{background:white}.wrap{width:100%;margin:0}.hero,section{border:0;padding:16px 0;background:white;color:#18251f}.hero .eyebrow,.hero .lead,.meta{color:#233b30}nav{display:none}.cta{background:white;text-decoration:underline;padding:0}.card,tr,h2,h3{break-inside:avoid}h2,h3{break-after:avoid}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="hero">
+<p class="eyebrow">StreamLine · Simplified PRD</p>
+<h1>Spotlight Curated Rail</h1>
+<p class="lead">Help new Wanderers turn a short window of free time into something worth watching by giving them a hand-picked starting point on the StreamLine homepage.</p>
+<p class="meta">Niklas Jonsson · Draft, ready for rapid validation · High-fidelity prototype<br>The Wanderer · Three weeks · Two engineers and one designer</p>
+<a class="cta" href="https://streamline-spotlight-lab2.aglownightingale32.chatgpt.site">Open the prototype</a>
+</header>
+<nav aria-label="PRD sections"><a href="#picture">The Big Picture</a><a href="#details">The Details</a><a href="#logistics">The Logistics</a></nav>
+<section id="picture" aria-labelledby="picture-heading">
+<h2 id="picture-heading">The Big Picture</h2>
+<h3>Press release</h3>
+<blockquote class="quote"><p>“StreamLine introduces Spotlight, a shortlist for the nights you just want to press Play.”</p></blockquote>
+<p>You have 45 minutes to unwind. You open StreamLine, scroll through rows of titles, and still can’t tell which one is worth your evening. Spotlight puts a hand-picked selection near the top of the homepage so you can start with six choices.</p>
+<p>Each pick shows its artwork, title, and runtime at a glance. When something catches your eye, select it to read the description and press <strong>Play</strong>.</p>
+<h3>Success metrics</h3>
+<div class="grid metrics">
+<div class="card"><strong>Primary · First-session play-start rate</strong>Increase the share of new Wanderers who intentionally start a title in their first session by at least <b>5 percentage points</b> versus the current homepage in an A/B test.</div>
+<div class="card"><strong>Guardrail · 30+ minute session rate</strong>If existing subscribers see the updated homepage, their share of sessions lasting 30 minutes or more should stay at or above the control group’s rate.</div>
+</div>
+<p class="muted">Across the overall funnel, 71% of visitors browse and 29% start playing. Use the test’s control group as the baseline for new Wanderers.</p>
+</section>
+<section id="details" aria-labelledby="details-heading">
+<h2 id="details-heading">The Details</h2>
+<h3>User stories</h3>
+<ul>
+<li><strong>Unsure where to start.</strong> Given a new Wanderer opens StreamLine for the first time, when the homepage loads, then one hand-picked Spotlight rail is visible near the top.</li>
+<li><strong>Short on time.</strong> Given a viewer has 45 minutes to unwind, when they scan the rail, then they can compare titles and runtimes before opening a title page.</li>
+<li><strong>Ready to watch.</strong> Given a viewer selects a title, when they press <b>Play</b> on its detail page, then simulated playback confirms that the same title has started.</li>
+</ul>
+<h3>Screens to build</h3>
+<div class="grid">
+<div class="card"><strong>Homepage</strong>StreamLine header, Spotlight heading, and one curated rail. Cards show artwork, title, and runtime. They support tap, click, and keyboard activation.</div>
+<div class="card"><strong>Title page</strong>Selected artwork, name, runtime, and description, with <b>Play</b> and <b>Back to Spotlight</b> controls.</div>
+<div class="card"><strong>Playback confirmation</strong>Simulated player, selected title, a visible <b>Playing</b> state, and <b>Back to title</b>.</div>
+</div>
+<h3 id="catalogue-heading">Approved prototype catalogue</h3>
+<table aria-labelledby="catalogue-heading"><thead><tr><th scope="col">Title</th><th scope="col">Runtime</th><th scope="col">Genre</th></tr></thead><tbody>
+<tr><th scope="row">Low Tide</th><td>38 min</td><td>Mystery</td></tr>
+<tr><th scope="row">Second Shift</th><td>29 min</td><td>Comedy</td></tr>
+<tr><th scope="row">Northbound</th><td>44 min</td><td>Documentary</td></tr>
+<tr><th scope="row">Paper Moons</th><td>24 min</td><td>Animation</td></tr>
+<tr><th scope="row">After the Rain</th><td>42 min</td><td>Drama</td></tr>
+<tr><th scope="row">Relay</th><td>36 min</td><td>Sci-fi</td></tr>
+</tbody></table>
+<h3 id="behaviour-heading">Smart behaviours</h3>
+<table aria-labelledby="behaviour-heading"><thead><tr><th scope="col">Situation</th><th scope="col">Outcome</th></tr></thead><tbody>
+<tr><th scope="row">Card selected</th><td>Open the detail page matching the card’s title ID.</td></tr>
+<tr><th scope="row">Play pressed</th><td>Show <strong>Playing</strong> for that same title if it is available. Require an explicit Play action.</td></tr>
+<tr><th scope="row">Back pressed</th><td>Return from playback to the same title. Return from the title page to Spotlight.</td></tr>
+<tr><th scope="row">Screen changes</th><td>Move keyboard focus to the new screen’s heading.</td></tr>
+<tr><th scope="row">Artwork missing</th><td>Show a neutral placeholder and keep the title and runtime visible.</td></tr>
+</tbody></table>
+<h3>Technical constraints</h3>
+<ul><li>Use React <code>useState</code> for interaction state, a fixed local catalogue, and bundled artwork.</li><li>Use no external APIs, backend, database, login, or real video streaming.</li><li>Represent an eligible new Wanderer’s first session and simulate the existing title-page-to-Play flow.</li></ul>
+</section>
+<section id="logistics" aria-labelledby="logistics-heading">
+<h2 id="logistics-heading">The Logistics</h2>
+<h3>Features out</h3>
+<p>Mood-based entry (A4), advanced filters (A9), AI personalisation, and a new player are outside this prototype. Editorial reasons to watch, weekly refreshes, and Hidden Gem badges can follow after the core flow has been tested.</p>
+<h3>Edge cases and catalogue guard</h3>
+<ul><li><strong>Invalid or unavailable title.</strong> Omit titles that are unavailable or lack a name or valid runtime. If no valid titles remain, show “Spotlight picks are unavailable right now.”</li><li><strong>Title becomes unavailable before Play.</strong> Show an unavailable message on the title page and offer <b>Back to Spotlight</b>.</li><li><strong>Catalogue integrity.</strong> Use only approved mock titles. Confirm playback only when the viewer presses <b>Play</b> on a valid title.</li></ul>
+<h3>Decision log</h3>
+<ul><li><strong>Prototype A1 on its own.</strong> A single curated rail tests whether a short list helps Wanderers choose and press Play.</li><li><strong>Start with six titles and reuse the existing flow.</strong> Six is the initial test size. The homepage, title page, and simulated playback give the team a complete journey to test within the sprint.</li></ul>
+<h3 id="eval-heading">Evaluations</h3>
+<blockquote class="quote"><p>“You have 45 minutes to unwind. Find something you’d watch and start it.”</p></blockquote>
+<table aria-labelledby="eval-heading"><thead><tr><th scope="col">Evaluation</th><th scope="col">Pass criterion</th></tr></thead><tbody>
+<tr><th scope="row">Unassisted completion</th><td>At least <strong>4 of 5</strong> participants reach simulated playback without prompting.</td></tr>
+<tr><th scope="row">Time on task</th><td>Median of <strong>30 seconds or less</strong> from homepage display to Play among participants who complete the task.</td></tr>
+<tr><th scope="row">Title accuracy and catalogue guard</th><td><strong>100%</strong> of valid cards open and play the matching title. <strong>Zero</strong> incomplete or unavailable titles reach playback in scripted checks.</td></tr>
+</tbody></table>
+</section>
+</main>
+</body>
+</html>
