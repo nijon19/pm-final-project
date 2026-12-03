@@ -53,4 +53,34 @@ _____
 
 ## Findings & decision _(after running it)_
 
+
+# Experimentation Plan (Module 5)
+
+## Get your documents ready
+- **From M3, your hypothesis sentence:** If we show new Wanderers a hand-picked selection near the top of the StreamLine homepage, then the share who start playback in their first session will increase by at least 5 percentage points vs. control, because a shorter list helps them decide what to watch.
+- **From M3, your primary success metric & guardrail metric:** Primary: Share of new Wanderers who intentionally start a title during their first session. Guardrail: Among existing subscribers who see the updated homepage, the share of sessions lasting 30 minutes or more must stay at or above the control group’s rate.
+- **From M4, the feature you scoped in your PRD this is what you're testing:** Spotlight Curated Rail, one row of six hand-picked titles near the top of the StreamLine homepage. Each card shows artwork, title, and runtime, and opens the existing title page where viewers can press Play.
+
+## Define your experiment parameters
+- **Feature under test pull from your M4 PRD:** Spotlight Curated Rail. Add one row of six hand-picked titles near the top of the StreamLine homepage. Each card shows artwork, title, and runtime and opens the existing title page. The control group sees the current homepage.
+- **Persona pull your M2 persona:** The Wanderer, a new viewer who arrives without a specific title in mind and wants to find something worth watching quickly.
+- **Expected outcome the behaviour change you expect, from your M3 hypothesis:** More new Wanderers choose a title and press Play during their first session.
+- **Primary success metric the one number that defines success, from M3:** Percentage of eligible new Wanderers who intentionally start playback at least once in their first session. Target +5 percentage points vs. control.
+- **Baseline rate today's rate of your primary metric, from your M3 data:** 29% overall play-start rate from the prior funnel, used as a planning proxy. Measure the first-session baseline for new Wanderers in the control group
+- **Guardrail metric & boundary what must not break, and how far it can move before you investigate:** Among existing subscribers in a separately randomized cohort, the share of sessions lasting 30 minutes or more should stay at or above control. Investigate any observed decline before expanding.
+- **Minimum Detectable Effect (MDE) the smallest improvement worth shipping, your floor:** 5%
+- **Sample size per arm use the calculator in the builder, baseline + MDE:** Approximately 1,355 eligible new Wanderers per arm using a 29% planning baseline, a 5-point MDE, 80% power, and a two-sided 5% significance threshold. Recalculate before launch if you have a baseline specific to new Wanderers.
+- **Traffic split & test duration 50/50 standard · cover ≥ 2 weekly cycles:** Randomize 50/50 by user and keep each user in the same group. Plan for at least 14 days and enough eligible traffic to reach the planned sample in both arms.
+- **Significance threshold p < 0.05 is standard, explain any deviation:** Two-sided p < 0.05 for the primary metric. Evaluate at the planned end of the test.
+
+## Define your control and variant
+- **Control (A) the current experience, reference your M2 moment of misery and M3 funnel/workflow data:** Viewers see the current StreamLine homepage and browse the existing rows. The M2 moment of misery is scrolling through rows of titles and still being unsure what’s worth watching. In the overall funnel, 71% of visitors browse and 29% start playing. The control group provides the first-session baseline for new Wanderers.
+- **Variant (B) your single change, copy the relevant screens & functional requirements from your M4 PRD:** Add one Spotlight rail with six hand-picked titles near the top of the homepage. M4 PRD: “StreamLine header, Spotlight heading, and one curated rail. Cards show artwork, title, and runtime. They support tap, click, and keyboard activation.” Selecting a card opens the matching title page, where the viewer explicitly presses Play to start playback.
+- **Isolation check, what has NOT changed? list everything identical between arms (app version, recommendation engine, notifications, onboarding). If something changed inadvertently, your test is compromised.:** Both groups use the same app version, catalogue, recommendation engine, existing homepage rows, search, title-page layout, playback flow, onboarding, notifications, and signup messaging. The Spotlight rail is the only difference.
+
+## Formalize your hypothesis & shipping criteria
+- **Your hypothesis (filled in):** I believe that showing the Spotlight Curated Rail to new Wanderers will help more of them find something worth watching and press Play. We expect first-session play starts to increase by at least 5 percentage points vs. control over a test lasting at least 14 days.
+- **Your shipping criteria (filled in):** Ship if first-session play starts improve by at least 5 percentage points vs. control, with two-sided p < 0.05, and the guardrail holds. Iterate if the lift is positive but below 5 points. Hold and retest if the lift reaches 5 points but the result is inconclusive. Kill this variant if play starts are flat or decline at the planned readout.
+- **Hardest parameter to define, and did it change your hypothesis? quick debrief:** did it change your hypothesis?	The baseline was hardest to define because 29% is the overall play-start rate, while the experiment targets new Wanderers in their first session. I used 29% as a provisional input for sample sizing. The hypothesis and 5-point target stayed the same.
+
 _____
